@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hola, soy Ricardo Vásquez
 
-<!--
-**ricardovasquezcr/ricardovasquezcr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería en Sistemas  
+💻 Apasionado por la programación y el desarrollo de software  
+📍 Costa Rica  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mí
+
+Soy estudiante de Ingeniería en Sistemas con interés en el desarrollo de aplicaciones, bases de datos y soluciones tecnológicas que resuelvan problemas reales.
+
+Actualmente me encuentro fortaleciendo mis habilidades en programación, desarrollo web y construcción de software práctico.
+
+---
+
+## 🧠 Tecnologías y lenguajes en aprendizaje
+
+- 💻 Java
+- 🌐 PHP
+- 🐍 Python
+- 🧩 C++
+- 🗄️ Bases de datos SQL
+- 🖥️ Desarrollo web
+
+---
+
+## 📂 Proyectos
+
+En este perfil encontrarás proyectos académicos, prácticas y desarrollos personales realizados durante mi formación.
+
+---
+
+## 🎯 Objetivo profesional
+
+Convertirme en un desarrollador de software capaz de crear soluciones eficientes, seguras y útiles para empresas y personas.
+
+---
+
+## 📫 Contacto
+
+- ✉️ Email: ricardovasquezcr@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/ricardo-v%C3%A1squez-a29079372/
